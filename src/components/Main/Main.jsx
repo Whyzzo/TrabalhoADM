@@ -289,6 +289,64 @@ export function Main() {
             </div>
           </div>
         </div>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-white mb-50">
+          <div className="flex flex-col lg:flex-row gap-10 items-start">
+            {/* TEXTO */}
+            <div className="flex-1">
+              <Fade triggerOnce>
+                <h1 className="border-b-4 border-red-600 inline text-2xl sm:text-3xl font-bold">
+                  Teoria Clássica (Henri Fayol)
+                </h1>
+              </Fade>
+
+              <p className="mt-4 text-base sm:text-lg leading-relaxed mb-10">
+                A <b>Teoria Clássica</b> está presente na arquitetura
+                administrativa: planejamento estratégico definido pela matriz,
+                divisão de funções (finanças, marketing, supply chain),
+                hierarquia e procedimentos formais de controle e reporte
+                (auditoria interna, relatórios trimestrais, comitês executivos).
+                A governança corporativa, tão necessária para uma empresa
+                listada e presente em centenas de jurisdições, requer estruturas
+                formais, responsabilidades claras e mecanismos de coordenação —
+                exatamente o tipo de solução defendida por Fayol. A clareza de
+                papéis (quem responde pelo quê) permite à Coca-Cola manter
+                coerência de marca global, mesmo com diferenças regionais na
+                execução.
+              </p>
+
+              <p className="text-base sm:text-lg leading-relaxed mb-4">
+                Aplicação na Coca-Cola:
+              </p>
+
+              <ul className="list-disc list-inside text-base sm:text-lg leading-relaxed mb-10 space-y-3">
+                <li>
+                  A estrutura matricial/funcional + regional da Coca-Cola
+                  evidencia princípios de Fayolismo: funções gerenciais bem
+                  definidas (planejamento estratégico pela matriz; execução
+                  pelas unidades regionais), hierarquia clara em muitos níveis e
+                  regras formais de autoridade e responsabilidade
+                </li>
+                <li>
+                  Processos de governança corporativa, relatórios financeiros e
+                  procedimentos de compliance refletem a preocupação clássica
+                  com controle e coordenação.
+                </li>
+              </ul>
+            </div>
+
+            {/* IMAGEM + LEGENDA */}
+            <div className="w-full lg:w-1/3 flex flex-col items-center">
+              <img
+                src={Fayol}
+                alt="Frederick"
+                className="rounded-2xl shadow-lg max-w-xs lg:max-w-sm"
+              />
+              <p className="mt-2 text-sm sm:text-base text-gray-300 bg-red-600 p-2 rounded-2xl">
+                Henri Fayol
+              </p>
+            </div>
+          </div>
+        </div>
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-white mb-50">
           <div className="flex flex-col lg:flex-row gap-10 items-start">
@@ -345,65 +403,6 @@ export function Main() {
               />
               <p className="mt-2 text-sm sm:text-base text-gray-300 bg-red-600 p-2 rounded-2xl">
                 Elton Mayo
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-white mb-50">
-          <div className="flex flex-col lg:flex-row gap-10 items-start">
-            {/* TEXTO */}
-            <div className="flex-1">
-              <Fade triggerOnce>
-                <h1 className="border-b-4 border-red-600 inline text-2xl sm:text-3xl font-bold">
-                  Teoria Clássica (Henri Fayol)
-                </h1>
-              </Fade>
-
-              <p className="mt-4 text-base sm:text-lg leading-relaxed mb-10">
-                A <b>Teoria Clássica</b> está presente na arquitetura
-                administrativa: planejamento estratégico definido pela matriz,
-                divisão de funções (finanças, marketing, supply chain),
-                hierarquia e procedimentos formais de controle e reporte
-                (auditoria interna, relatórios trimestrais, comitês executivos).
-                A governança corporativa, tão necessária para uma empresa
-                listada e presente em centenas de jurisdições, requer estruturas
-                formais, responsabilidades claras e mecanismos de coordenação —
-                exatamente o tipo de solução defendida por Fayol. A clareza de
-                papéis (quem responde pelo quê) permite à Coca-Cola manter
-                coerência de marca global, mesmo com diferenças regionais na
-                execução.
-              </p>
-
-              <p className="text-base sm:text-lg leading-relaxed mb-4">
-                Aplicação na Coca-Cola:
-              </p>
-
-              <ul className="list-disc list-inside text-base sm:text-lg leading-relaxed mb-10 space-y-3">
-                <li>
-                  A estrutura matricial/funcional + regional da Coca-Cola
-                  evidencia princípios de Fayolismo: funções gerenciais bem
-                  definidas (planejamento estratégico pela matriz; execução
-                  pelas unidades regionais), hierarquia clara em muitos níveis e
-                  regras formais de autoridade e responsabilidade
-                </li>
-                <li>
-                  Processos de governança corporativa, relatórios financeiros e
-                  procedimentos de compliance refletem a preocupação clássica
-                  com controle e coordenação.
-                </li>
-              </ul>
-            </div>
-
-            {/* IMAGEM + LEGENDA */}
-            <div className="w-full lg:w-1/3 flex flex-col items-center">
-              <img
-                src={Fayol}
-                alt="Frederick"
-                className="rounded-2xl shadow-lg max-w-xs lg:max-w-sm"
-              />
-              <p className="mt-2 text-sm sm:text-base text-gray-300 bg-red-600 p-2 rounded-2xl">
-                Henri Fayol
               </p>
             </div>
           </div>
